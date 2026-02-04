@@ -40,19 +40,49 @@ for creating new measure following DAX expression was written;
 
 A Line Chart was used to represent YOY Sales Growth :
 
+"https://github.com/user-attachments/assets/5581603e-056a-47c9-beac-8af1d7817177"
+
+- Step 5 : Adding the Offer Price Column & Scatter Plot
+
+for creating new column following DAX expression was written;
+
+    Offer Price = (100*'Housing Data'[purchase_price])/(100-'Housing Data'[%_change_between_offer_and_purchase])
+
+A Scatter Chart was used to represent Offer Price:
+
+https://github.com/user-attachments/assets/ca77b663-ce21-4b38-be63-a35a5dcdaa32
+
+- Step 6 : Using MEDIANX DAX Function to create median sales price change by region chart 
+
+for creating new Measure following DAX expression was written;
+
+      Median Sale Price Chage = 
+      VAR currmedianprice=
+              MEDIANX(FILTER('Housing Data',YEAR('Housing Data'[date (MM/DD/YYYY)])=
+              YEAR(MAX('Housing Data'[date (MM/DD/YYYY)]))),'Housing Data'[purchase_price])
 
 
+      VAR premedianprice=
+           MEDIANX(FILTER('Housing Data',YEAR('Housing Data'[date (MM/DD/YYYY)])=
+           YEAR(MAX('Housing Data'[date (MM/DD/YYYY)]))-1),'Housing Data'[purchase_price])
 
 
+      RETURN
+       IF(premedianprice<>0,(currmedianprice-premedianprice)/premedianprice,BLANK())
 
+A Bar Chart was used to represent   Median Sale Price Chage by Region:
 
+https://github.com/user-attachments/assets/4f47fa77-a0af-43df-99c0-178bb79cfbef
 
-
-
-
-
-
-
+- Step 7 :
+- Step 8 :
+- Step 9 :
+- Step 10 :
+- Step 11 :
+- Step 12 :
+- Step 13 :
+- Step 14 :
+- Step 15 :
 
 
 
