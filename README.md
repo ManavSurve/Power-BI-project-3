@@ -74,211 +74,101 @@ A Bar Chart was used to represent   Median Sale Price Chage by Region:
 
 https://github.com/user-attachments/assets/4f47fa77-a0af-43df-99c0-178bb79cfbef
 
-- Step 7 :
-- Step 8 :
-- Step 9 :
-- Step 10 :
-- Step 11 :
-- Step 12 :
-- Step 13 :
-- Step 14 :
-- Step 15 :
+- Step 7 : Adding Units Sold (CALCULATE, DISTINCTCOUNT, YEAR, QUARTER, MAX DAX Functions
 
+for creating new Measure following DAX expression was written;
 
+    Unit Sold in Latest Year & Quater = 
+         CALCULATE(DISTINCTCOUNT('Housing Data'[house_id]),
+         YEAR('Housing Data'[date (MM/DD/YYYY)])=YEAR(MAX('Housing Data'[date (MM/DD/YYYY)]))&& QUARTER('Housing Data'[date (MM/DD/YYYY)])=QUARTER(MAX('Housing Data'[date         (MM/DD/YYYY)])))
 
-- Step 5 : For calculating average delay time, null values were not taken into account as only less than 1% values are null in this column(i.e column named "Arrival Delay") 
-- Step 6 : In the report view, under the view tab, theme was selected.
-- Step 7 : Since the data contains various ratings, thus in order to represent ratings, a new visual was added using the three ellipses in the visualizations pane in report view. 
-- Step 8 : Visual filters (Slicers) were added for four fields named "Class", "Customer Type", "Gate Location" & "Type of travel".
-- Step 9 : Two card visuals were added to the canvas, one representing average departure delay in minutes & other representing average arrival delay in minutes.
-           Using visual level filter from the filters pane, basic filtering was used & null values were unselected for consideration into average calculation.
-           
-           Although, by default, while calculating average, blank values are ignored.
-- Step 10 : A bar chart was also added to the report design area representing the number of satisfied & neutral/unsatisfied customers. While creating this visual, field named "Gender" was also added to the Legends bucket, thus number of customers are also seggregated according the gender. 
-- Step 11 : Ratings Visual was used to represent different ratings mentioned below,
+A Card Chart was used to represent Unit Sold in Latest Year & Quater:
 
-  (a) Baggage Handling
+https://github.com/user-attachments/assets/6b962113-e93d-4622-a363-1402ea4da43b
 
-  (b) Check-in Services
+- Step 8 : Last 12 month Sales (CALCULATE, DATESINPERIOD & SUM DAX functions)
+
+for creating new Measure following DAX expression was written;
+
+      Last 12 Month Sales = CALCULATE(SUM('Housing Data'[purchase_price]),DATESINPERIOD('Housing Data'[date (MM/DD/YYYY)],MAX('Housing Data'[date (MM/DD/YYYY)]),-12,MONTH))
+
+      
+- Step 9 :Creating the Sales performance page
+
   
-  (c) Cleanliness
+- Step 10 : Sales by Region (CALCULATE, SUM & ALLEXCEPT DAX Function)
+
+  for creating new Measure following DAX expression was written;
+
+      Sales by Region = CALCULATE(SUM('Housing Data'[purchase_price]),ALLEXCEPT('Housing Data','Housing Data'[region]))
+
+A staced Bar Chart was used to represent Sales by Region :
+
+  "https://github.com/user-attachments/assets/26a34f6c-c0ad-4f24-8eaa-10680ebe2872"
   
-  (d) Ease of online booking
+- Step 11 : Create TOTALYTD DAX Function & table visual
+
+   for creating new Measure following DAX expression was written;
+
+      Total YTD Sales = TOTALYTD(SUM('Housing Data'[purchase_price]),'Housing Data'[date (MM/DD/YYYY)])
   
-  (e) Food & Drink
+- Step 12 : Adding the donut chart on sales performance page
+
+A Donut Chart was used to represent  Average Price SQM by region
+
+https://github.com/user-attachments/assets/bbba96eb-f607-48f2-a769-06ea80c920fb" 
+
+- Step 13 : creating new Measure as Offer to SQM Price
+
+   for creating new Measure following DAX expression was written;
+
+      Offer to SQM Ration = DIVIDE(SUM('Housing Data'[Offer Price]),SUM('Housing Data'[sqm]))
+
+  A staced Bar Chart was used to represent  Offer to SQM Ration :
+
+  "https://github.com/user-attachments/assets/a86c0878-9ff7-4935-afa6-c694ce573557"
+
   
-  (f) In-flight Entertainment
-
-  (g) In-flight Service
+- Step 14 :Publishing the report to Power BI Service
   
-  (h) In-flight wifi service
+- Step 15 :Creating & Publishing the report to New Workspace
+- 
+- Step 16 :Adding clustered bar chart to show Avg offer/purchase price comparison
+
+  A Clustered Bar Chart was used to represent  Avg offer/purchase price comparison :
+
+  "https://github.com/user-attachments/assets/c9b5f4e9-edaf-4667-b468-411d0f5c2912"
+
   
-  (i) Leg Room service
+- Step 17 : Adding clustered bar chart to show AInflation/Interest/Yield Price by House Type
+
+   A Clustered Bar Chart was used to represent AInflation/Interest/Yield Price by House Type:
+
+  "https://github.com/user-attachments/assets/06106226-cd60-480c-ad44-8859462bfd89"
   
-  (j) On-board service
-  
-  (k) Online boarding
-  
-  (l) Seat comfort
-  
-  (m) Departure & arrival time convenience
-  
-In our dataset, Some parameters were assigned value 0, representing those parameters are not applicable for some customers.
 
-All these values have been ignored while calculating average rating for each of the parameters mentioned above.
+- Step 18 : Adding Line and Stacked Column chart to show Avg SQM/SQM_Price by House Type
 
-- Step 12 : In the report view, under the insert tab, two text boxes were added to the canvas, in one of them name of the airlines was mentioned & in the other one company's tagline was written.
-- Step 13 : In the report view, under the insert tab, using shapes option from elements group a rectangle was inserted & similarly using image option company's logo was added to the report design area. 
-- Step 14 : Calculated column was created in which, customers were grouped into various age groups.
+   A  Line and Stacked Column chart was used to represent Avg SQM/SQM_Price by House Type:
 
-for creating new column following DAX expression was written;
-       
-        Age Group = 
-        
-        if(airline_passenger_satisfaction[Age]<=25, "0-25 (25 included)",
-        
-        if(airline_passenger_satisfaction[Age]<=50, "25-50 (50 included)",
-        
-        if(airline_passenger_satisfaction[Age]<=75, "50-75 (75 included)",
-        
-        "75-100 (100 included)")))
-        
-Snap of new calculated column ,
+  "https://github.com/user-attachments/assets/1ba3a5b2-94b6-4244-8aa1-1cda3d4ab20a"
 
-![Snap_1](https://user-images.githubusercontent.com/102996550/174089602-ab834a6b-62ce-4b62-8922-a1d241ec240e.jpg)
-
-        
-- Step 15 : New measure was created to find total count of customers.
-
-Following DAX expression was written for the same,
-        
-        Count of Customers = COUNT(airline_passenger_satisfaction[ID])
-        
-A card visual was used to represent count of customers.
-
-![Snap_Count](https://user-images.githubusercontent.com/102996550/174090154-424dc1a4-3ff7-41f8-9617-17a2fb205825.jpg)
-
-        
- - Step 16 : New measure was created to find  % of customers,
- 
- Following DAX expression was written to find % of customers,
- 
-         % Customers = (DIVIDE(airline_passenger_satisfaction[Count of Customers], 129880)*100)
- 
- A card visual was used to represent this perecntage.
- 
- Snap of % of customers who preferred business class
- 
- ![Snap_Percentage](https://user-images.githubusercontent.com/102996550/174090653-da02feb4-4775-4a95-affb-a211ca985d07.jpg)
-
- 
- - Step 17 : New measure was created to calculate total distance travelled by flights & a card visual was used to represent total distance.
- 
- Following DAX expression was written to find total distance,
- 
-         Total Distance Travelled = SUM(airline_passenger_satisfaction[Flight Distance])
-    
- A card visual was used to represent this total distance.
- 
- 
- ![Snap_3](https://user-images.githubusercontent.com/102996550/174091618-bf770d6c-34c6-44d4-9f5e-49583a6d5f68.jpg)
- 
- - Step 18 : The report was then published to Power BI Service.
- 
- 
-![Publish_Message](https://user-images.githubusercontent.com/102996550/174094520-3a845196-97e6-4d44-8760-34a64abc3e77.jpg)
-
-# Snapshot of Dashboard (Power BI Service)
-
-![dashboard_snapo](https://user-images.githubusercontent.com/102996550/174096257-11f1aae5-203d-44fc-bfca-25d37faf3237.jpg)
-
- 
  # Report Snapshot (Power BI DESKTOP)
-
  
-![Dashboard_upload](https://user-images.githubusercontent.com/102996550/174074051-4f08287a-0568-4fdf-8ac9-6762e0d8fa94.jpg)
-
-# Insights
-
-A single page report was created on Power BI Desktop & it was then published to Power BI Service.
-
-Following inferences can be drawn from the dashboard;
-
-### [1] Total Number of Customers = 129880
-
-   Number of satisfied Customers (Male) = 28159 (21.68 %)
-
-   Number of satisfied Customers (Female) = 28269 (21.76 %)
-
-   Number of neutral/unsatisfied customers (Male) = 35822 (27.58 %)
-
-   Number of neutral/unsatisfied customers (Female) = 37630 (28.97 %)
-
-
-           thus, higher number of customers are neutral/unsatisfied.
-           
-### [2] Average Ratings
-
-    a) Baggage Handling - 3.63/5
-    b) Check-in Service - 3.31/5
-    c) Cleanliness - 3.29/5
-    d) Ease of online booking - 2.88/5
-    e) Food & Drink - 3.21/5
-    f) In-flight Entertainment - 3.36/5
-    g) In-flight service - 3.64/5
-    h) In-flight Wifi service - 2.81/5
-    i) Leg room service - 3.37/5
-    j) On-board service - 3.38/5
-    k) Online boarding - 3.33/5
-    l) Seat comfort - 3.44/5
-    m) Departure & arrival convenience - 3.22/5
+- HOUSE MARKET OVERVIEW (Page 1)
   
-  while calculating average rating, null values have been ignored as they were not relevant for some customers. 
-  
-  These ratings will change if different visual filters will be applied.  
-  
-  ### [3] Average Delay 
-  
-      a) Average delay in arrival(minutes) - 15.09
-      b) Average delay in departure(minutes) - 14.71
-Average delay will change if different visual filters will be applied.
+  "https://github.com/user-attachments/assets/f0402ccf-4d08-40a4-8043-2cc56d3bb55e"
 
- ### [4] Some other insights
- 
- ### Class
- 
- 1.1) 47.87 % customers travelled by Business class.
- 
- 1.2) 44.89 % customers travelled by Economy class.
- 
- 1.3) 7.25 % customers travelled by Economy plus class.
- 
-         thus, maximum customers travelled by Business class.
- 
- ### Age Group
- 
- 2.1)  21.69 % customers belong to '0-25' age group.
- 
- 2.2)  52.44 % customers belong to '25-50' age group.
- 
- 2.3)  25.57 % customers belong to '50-75' age group.
- 
- 2.4)  0.31 % customers belong to '75-100' age group.
- 
-         thus, maximum customers belong to '25-50' age group.
-         
-### Customer Type
+# Report Snapshot (Power BI DESKTOP)
 
-3.1) 18.31 % customers have customer type 'First time'.
+- SALES PERFORMANCE (PAGE 2)
 
-3.2) 81.69 % customers have customer type 'returning'.
-       
-       thus, more customers have customer type 'returning'.
+    "https://github.com/user-attachments/assets/3bed92d7-077b-40ea-97b9-adffcd19786e"
 
-### Type of travel
+# Report Snapshot (Power BI DESKTOP)
 
-4.1) 69.06 % customers have travel type 'Business'.
+ - HOUSE TYPE ANALISYS
 
-4.2) 30.94 % customers have travel type 'Personal'.
+    "https://github.com/user-attachments/assets/40c35db4-606c-48e2-bb02-b6b57ef11a7b" 
 
-        thus, more customers have travel type 'Business'.
+
