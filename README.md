@@ -40,7 +40,7 @@ for creating new measure following DAX expression was written;
 
 A Line Chart was used to represent YOY Sales Growth :
 
-"https://github.com/user-attachments/assets/5581603e-056a-47c9-beac-8af1d7817177"
+![Image](https://github.com/user-attachments/assets/92d02457-548e-4c95-b5dc-48a63483e5e2)
 
 - Step 5 : Adding the Offer Price Column & Scatter Plot
 
@@ -50,7 +50,7 @@ for creating new column following DAX expression was written;
 
 A Scatter Chart was used to represent Offer Price:
 
-https://github.com/user-attachments/assets/ca77b663-ce21-4b38-be63-a35a5dcdaa32
+![Image](https://github.com/user-attachments/assets/1a1b824d-8605-4929-9ffc-fa8fbda488d3)
 
 - Step 6 : Using MEDIANX DAX Function to create median sales price change by region chart 
 
@@ -72,7 +72,7 @@ for creating new Measure following DAX expression was written;
 
 A Bar Chart was used to represent   Median Sale Price Chage by Region:
 
-https://github.com/user-attachments/assets/4f47fa77-a0af-43df-99c0-178bb79cfbef
+![Image](https://github.com/user-attachments/assets/077d4d99-fc4f-4e15-9866-2d4ce66058c0)
 
 - Step 7 : Adding Units Sold (CALCULATE, DISTINCTCOUNT, YEAR, QUARTER, MAX DAX Functions
 
@@ -84,7 +84,7 @@ for creating new Measure following DAX expression was written;
 
 A Card Chart was used to represent Unit Sold in Latest Year & Quater:
 
-https://github.com/user-attachments/assets/6b962113-e93d-4622-a363-1402ea4da43b
+![Image](https://github.com/user-attachments/assets/44f0ccde-80d5-4dfb-a24d-85bf02918a53)
 
 - Step 8 : Last 12 month Sales (CALCULATE, DATESINPERIOD & SUM DAX functions)
 
@@ -104,7 +104,7 @@ for creating new Measure following DAX expression was written;
 
 A staced Bar Chart was used to represent Sales by Region :
 
-  "https://github.com/user-attachments/assets/26a34f6c-c0ad-4f24-8eaa-10680ebe2872"
+ ![Image](https://github.com/user-attachments/assets/e03ff335-1255-4d76-b829-001bb2bfa8d7)
   
 - Step 11 : Create TOTALYTD DAX Function & table visual
 
@@ -116,7 +116,7 @@ A staced Bar Chart was used to represent Sales by Region :
 
 A Donut Chart was used to represent  Average Price SQM by region
 
-https://github.com/user-attachments/assets/bbba96eb-f607-48f2-a769-06ea80c920fb" 
+![Image](https://github.com/user-attachments/assets/6a55de0e-15bb-4405-897a-db938852d638)
 
 - Step 13 : creating new Measure as Offer to SQM Price
 
@@ -126,7 +126,7 @@ https://github.com/user-attachments/assets/bbba96eb-f607-48f2-a769-06ea80c920fb"
 
   A staced Bar Chart was used to represent  Offer to SQM Ration :
 
-  "https://github.com/user-attachments/assets/a86c0878-9ff7-4935-afa6-c694ce573557"
+ ![Image](https://github.com/user-attachments/assets/851c0c08-dde1-44af-87c3-fcbe3249b924)
 
   
 - Step 14 :Publishing the report to Power BI Service
@@ -137,38 +137,36 @@ https://github.com/user-attachments/assets/bbba96eb-f607-48f2-a769-06ea80c920fb"
 
   A Clustered Bar Chart was used to represent  Avg offer/purchase price comparison :
 
-  "https://github.com/user-attachments/assets/c9b5f4e9-edaf-4667-b468-411d0f5c2912"
-
+ ![Image](https://github.com/user-attachments/assets/4b64f45a-d741-47aa-9dfe-b6f838bbc5a5)
   
 - Step 17 : Adding clustered bar chart to show AInflation/Interest/Yield Price by House Type
 
    A Clustered Bar Chart was used to represent AInflation/Interest/Yield Price by House Type:
 
-  "https://github.com/user-attachments/assets/06106226-cd60-480c-ad44-8859462bfd89"
+![Image](https://github.com/user-attachments/assets/17340ab9-5b9f-4cfd-8f5e-4abc772d9b80)
   
 
 - Step 18 : Adding Line and Stacked Column chart to show Avg SQM/SQM_Price by House Type
 
    A  Line and Stacked Column chart was used to represent Avg SQM/SQM_Price by House Type:
 
-  "https://github.com/user-attachments/assets/1ba3a5b2-94b6-4244-8aa1-1cda3d4ab20a"
+![Image](https://github.com/user-attachments/assets/584bfabb-5f52-49b0-80dc-4562256afc29)
 
  # Report Snapshot (Power BI DESKTOP)
  
 - HOUSE MARKET OVERVIEW (Page 1)
   
-  "https://github.com/user-attachments/assets/f0402ccf-4d08-40a4-8043-2cc56d3bb55e"
+ ![Image](https://github.com/user-attachments/assets/d88d12b2-9c7f-4ef4-beb5-f67ca5c350ba)
 
 # Report Snapshot (Power BI DESKTOP)
 
 - SALES PERFORMANCE (PAGE 2)
 
-    "https://github.com/user-attachments/assets/3bed92d7-077b-40ea-97b9-adffcd19786e"
+ ![Image](https://github.com/user-attachments/assets/c53214da-6de8-4319-95ad-ffc5d809243f)
 
 # Report Snapshot (Power BI DESKTOP)
 
  - HOUSE TYPE ANALISYS
 
-    "https://github.com/user-attachments/assets/40c35db4-606c-48e2-bb02-b6b57ef11a7b" 
-
+ ![Image](https://github.com/user-attachments/assets/7ad3e5d8-cc65-4811-8c48-091c0a12da10)
 
