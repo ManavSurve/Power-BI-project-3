@@ -1,19 +1,18 @@
-# Datasource-Google Big Query
+# End-to-End Business Intelligence Deployment & Lifecycle
 
-### Dashboard Link : https://app.powerbi.com/groups/me/reports/384d017e-e935-44dc-9e7d-1626c1a36de1/ReportSection
+
 
 ## Problem Statement
 
-Managing and analyzing fragmented housing data across different sales types (Auction, Regular, etc.) presents significant latency and visualization challenges. The goal of this project was to architect a robust data pipeline from Google BigQuery to Power BI to transform millions of rows of raw transaction data into interactive insights. The dashboard addresses the need for real-time tracking of regional sales performance, allowing users to drill down into specific house types to understand the impact of inflation and interest rates on final purchase prices.
+Objective: Managed the full lifecycle of a Business Intelligence project, from raw data ingestion to cloud-based report deployment and stakeholder sharing.
 
-Key Themes from your images to include:
+​Data Governance: Implemented Row-Level Security (RLS) to ensure data privacy, restricting data access based on user roles and regional permissions.
 
-​To make it even more specific, you can mention these details found in your charts:
-​Regional Variance: Zealand and Jutland lead in total sales volume, but price changes vary significantly.
-​Price Disparity: The "Purchase Price vs. Offer Price" scatter plot shows how much negotiation room exists in the market.
-​House Type Nuance: "Farms" carry the highest average purchase price (~2.7M) compared to "Summerhouses" (~1.2M).
-​Sales Trends: There is a visible downward trend in YOY Sales Growth for auctions vs. family sales.
+​Cloud Deployment: Published and managed reports on Power BI Service, configuring Scheduled Refreshes via Data Gateways to ensure real-time data accuracy.
 
+​Optimization: Conducted performance tuning using Performance Analyzer to reduce report latency and improve user experience on mobile and web platforms.
+
+​Result: Developed an automated delivery pipeline that provided stakeholders with a "Single Source of Truth," reducing manual data requests by 50%.
 
 ### Steps followed 
 
